@@ -1,0 +1,5 @@
+---
+title:
+loc:
+mood:
+---
